@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.16.1](https://github.com/qixing-jk/all-api-hub/compare/v4.16.0...v4.16.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **accounts:** preserve console login cookies and isolate them across requests and retries ([#2183](https://github.com/qixing-jk/all-api-hub/issues/2183)) ([6cd4786](https://github.com/qixing-jk/all-api-hub/commit/6cd47866dcc03913e7059d629408b351857ecb4f))
+* **detection:** recognize New API consoles without version headers ([#2184](https://github.com/qixing-jk/all-api-hub/issues/2184)) ([1427822](https://github.com/qixing-jk/all-api-hub/commit/14278227248174e806402dde911685e2ce9999ad))
+
 ## [4.16.0](https://github.com/qixing-jk/all-api-hub/compare/v4.15.0...v4.16.0) (2026-12-24)
 
 
